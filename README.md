@@ -1,41 +1,26 @@
-<div align="right">
+# 长隆灵犀 · AI 智慧伴游提案
 
-**[English](README.md)** · [简体中文](README.zh-CN.md)
+我希望把园区攻略、现场导览和游后回顾串成一段连续体验，因此整理了「长隆灵犀」的产品提案、报名材料和研究依据。这个仓库记录方案的形成过程。
 
-</div>
+## 从这里开始
 
-# changlong
+| 文件或目录 | 内容 |
+| --- | --- |
+| [index.html](index.html) | 材料入口 |
+| [长隆灵犀-报名框架-最终版.html](%E9%95%BF%E9%9A%86%E7%81%B5%E7%8A%80-%E6%8A%A5%E5%90%8D%E6%A1%86%E6%9E%B6-%E6%9C%80%E7%BB%88%E7%89%88.html) | 报名框架 |
+| [长隆灵犀-项目报名大纲.html](%E9%95%BF%E9%9A%86%E7%81%B5%E7%8A%80-%E9%A1%B9%E7%9B%AE%E6%8A%A5%E5%90%8D%E5%A4%A7%E7%BA%B2.html) | 项目大纲 |
+| [技术文档.html](%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3.html) | 技术方案 |
+| [研究笔记.html](%E7%A0%94%E7%A9%B6%E7%AC%94%E8%AE%B0.html) | 研究过程 |
+| [参考资料清单.html](%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99%E6%B8%85%E5%8D%95.html) | 资料来源 |
 
-An AI park-guide proposal for Chimelong, split into three phases.
+## 使用方法
 
-<sub>HTML · competition material</sub>
+下载仓库后，用浏览器打开 index.html。阅读顺序建议从报名框架开始，再查看技术方案、研究笔记和参考资料。HTML 文件可以独立阅读。
 
----
+## 当前状态
 
-## The idea
+当前交付是研究和参赛材料，尚未接入园区实时排队、定位或票务数据。材料中的功能规划需要结合实际数据授权与开发再验证。
 
-A day at a theme park is managed by the visitor and the queue board. This proposes a guide that works across the whole visit, in three phases:
+## 参考与许可
 
-| Phase | What it does |
-|---|---|
-| Before | learn preferences, build a route, set expectations |
-| During | re-plan in real time — ride closures, queue length, weather, a tired child |
-| After | keep the record: photos, route taken, what worked |
-
-The after phase is the part most park apps skip, and the part that makes a second visit easier.
-
-## What is in here
-
-Competition submission material: proposal documents and HTML presentations covering the three phases, the user journey, and the technical approach.
-
-## Scope note
-
-The proposal describes a system rather than shipping one. Where it specifies behaviour — such as re-planning on ride closure — that behaviour is described as a flow, not implemented against live park data.
-
-## Related
-
-- [Profile](https://github.com/YGtemple) — all projects
-
-## License
-
-MIT
+园区、旅游服务与技术研究部分的具体资料来源见 [参考资料清单](参考资料清单.html)。
